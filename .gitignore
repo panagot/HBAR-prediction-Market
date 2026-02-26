@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea
+.vscode
+
+# Env / secrets (if you add backend later)
+.env
+.env.local
+*.pem
